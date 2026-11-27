@@ -21,6 +21,7 @@ from chart_data import chart_data
 from question_scope import apply_time_selection
 from dashboard import filters, queries, guarded_query, validate_country_scope
 from policy_engine import authorize, policy_facts
+from live_tracing import start_trace, finish_trace
 
 
 class Application:
@@ -90,6 +91,9 @@ class Application:
         if not self.lock.acquire(blocking=False):
             raise BlockingIOError('Another question is running; please wait')
         trace_id, started = uuid.uuid4().hex, time.monotonic()
+        trace = start_trace(trace_id, question, time_selection, country, self.model)
+        result = {}
+        failure = None
         try:
             state = None
             if session_id is not None:
@@ -128,7 +132,11 @@ class Application:
                 json.dumps(result,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
             # Return the trace, not local source fingerprints, to the browser.
             return {key:value for key,value in result.items() if key!='provenance'}
+        except Exception as error:
+            failure = error
+            raise
         finally:
+            finish_trace(trace, result, failure)
             self.lock.release()
 
 

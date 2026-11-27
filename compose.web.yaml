@@ -4,6 +4,9 @@ services:
       file: compose.yaml
       service: analytics-job
     hostname: intelligence-web
+    env_file:
+      - path: .private/langfuse/web.env
+        required: false
     environment:
       HADOOP_USER_NAME: ci_analyst
     profiles: [web]
