@@ -3,4 +3,4 @@
 - [ฉบับนำเสนอ 55 นาที](customer-intelligence-talk.pptx) ใช้เปิดนำเสนอ มีเวลาในบันทึกผู้พูดและรายละเอียด Docker สองหน้าที่ซ่อนไว้สำหรับตอบคำถาม
 - [คู่มือระบบฉบับเต็ม](customer-intelligence-system-guide.pptx) ใช้เปิดดูรายละเอียดทางเทคนิค
 
-ตัวเลขในสไลด์อ้างอิง [ผลประเมินที่รันจริง](../reports/BENCHMARK_FOLLOWUP.md)
+ไฟล์ PowerPoint ในโฟลเดอร์นี้จัดทำก่อนผลรันซ้ำวันที่ 27 พฤศจิกายน 2026 ตรวจคะแนนล่าสุดจาก [รายงานผลประเมิน](../reports/BENCHMARK_FOLLOWUP.md) ซึ่งได้ Correctness 38/40 และ Faithfulness Pass 33/40

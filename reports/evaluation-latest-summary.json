@@ -1,0 +1,419 @@
+{
+  "evaluated_on": "2026-11-27",
+  "scope": "same 40 development SQL questions through web MCP and Spark",
+  "run_id": "769c34959d2f4acdade7d5bd3e431f91",
+  "build_run_id": "c81fa72c3c174a96bf8c03195b9e6f5e",
+  "source_sha256": "1d5bc4d53e38c4b0d33e32c0d4927c9a9d5330c450db4c3617795dd89fbe7109",
+  "gold_source_sha256": "06f1c9d4d1b3a7ad1f8f9f35ae6dbbc02401ee3919ce900a7cb475187f02d778",
+  "comparison_note": "JSON string decimals compared numerically for reference numeric columns; same evaluator tolerance",
+  "gold_method": "Previously executed reference results, identical immutable HDFS build required",
+  "judge_model": "qwen2.5:7b",
+  "summary": {
+    "all": {
+      "cases": 40,
+      "cases_correct": 38,
+      "sql_cases": 40,
+      "sql_cases_correct": 38,
+      "sql_correctness": 0.95,
+      "faithfulness_scored": 33,
+      "mean_faithfulness": 1.0,
+      "cases_with_ungrounded_claim": 0,
+      "judge_statuses": {
+        "error": 1,
+        "not_applicable": 6,
+        "scored": 33
+      }
+    },
+    "th": {
+      "cases": 20,
+      "cases_correct": 19,
+      "sql_cases": 20,
+      "sql_cases_correct": 19,
+      "sql_correctness": 0.95,
+      "faithfulness_scored": 16,
+      "mean_faithfulness": 1.0,
+      "cases_with_ungrounded_claim": 0,
+      "judge_statuses": {
+        "error": 1,
+        "not_applicable": 3,
+        "scored": 16
+      }
+    },
+    "en": {
+      "cases": 20,
+      "cases_correct": 19,
+      "sql_cases": 20,
+      "sql_cases_correct": 19,
+      "sql_correctness": 0.95,
+      "faithfulness_scored": 17,
+      "mean_faithfulness": 1.0,
+      "cases_with_ungrounded_claim": 0,
+      "judge_statuses": {
+        "not_applicable": 3,
+        "scored": 17
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "pair001-th",
+      "language": "th",
+      "family": "scalar",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair001-en",
+      "language": "en",
+      "family": "scalar",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair006-th",
+      "language": "th",
+      "family": "statistics",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    },
+    {
+      "id": "pair006-en",
+      "language": "en",
+      "family": "statistics",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair011-th",
+      "language": "th",
+      "family": "country",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair011-en",
+      "language": "en",
+      "family": "country",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair016-th",
+      "language": "th",
+      "family": "customer_ranking",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair016-en",
+      "language": "en",
+      "family": "customer_ranking",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair021-th",
+      "language": "th",
+      "family": "product_ranking",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair021-en",
+      "language": "en",
+      "family": "product_ranking",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair026-th",
+      "language": "th",
+      "family": "monthly",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair026-en",
+      "language": "en",
+      "family": "monthly",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair031-th",
+      "language": "th",
+      "family": "transaction_types",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair031-en",
+      "language": "en",
+      "family": "transaction_types",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair036-th",
+      "language": "th",
+      "family": "snapshot_counts",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair036-en",
+      "language": "en",
+      "family": "snapshot_counts",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair041-th",
+      "language": "th",
+      "family": "segment_statistics",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair041-en",
+      "language": "en",
+      "family": "segment_statistics",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair046-th",
+      "language": "th",
+      "family": "basket",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "error"
+    },
+    {
+      "id": "pair046-en",
+      "language": "en",
+      "family": "basket",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair051-th",
+      "language": "th",
+      "family": "repeat_rate",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair051-en",
+      "language": "en",
+      "family": "repeat_rate",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    },
+    {
+      "id": "pair056-th",
+      "language": "th",
+      "family": "ratios",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair056-en",
+      "language": "en",
+      "family": "ratios",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair061-th",
+      "language": "th",
+      "family": "windows",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    },
+    {
+      "id": "pair061-en",
+      "language": "en",
+      "family": "windows",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair066-th",
+      "language": "th",
+      "family": "time_buckets",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair066-en",
+      "language": "en",
+      "family": "time_buckets",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair071-th",
+      "language": "th",
+      "family": "snapshot_activity",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair071-en",
+      "language": "en",
+      "family": "snapshot_activity",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair076-th",
+      "language": "th",
+      "family": "monthly_max",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    },
+    {
+      "id": "pair076-en",
+      "language": "en",
+      "family": "monthly_max",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    },
+    {
+      "id": "pair077-th",
+      "language": "th",
+      "family": "country_share",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair077-en",
+      "language": "en",
+      "family": "country_share",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair078-th",
+      "language": "th",
+      "family": "having",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair078-en",
+      "language": "en",
+      "family": "having",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair079-th",
+      "language": "th",
+      "family": "line_quality",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair079-en",
+      "language": "en",
+      "family": "line_quality",
+      "status": "executed",
+      "sql_result_correctness": true,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair080-th",
+      "language": "th",
+      "family": "high_value_fraction",
+      "status": "executed",
+      "sql_result_correctness": false,
+      "faithfulness": 1.0,
+      "judge_status": "scored"
+    },
+    {
+      "id": "pair080-en",
+      "language": "en",
+      "family": "high_value_fraction",
+      "status": "failed",
+      "sql_result_correctness": false,
+      "faithfulness": null,
+      "judge_status": "not_applicable"
+    }
+  ]
+}
