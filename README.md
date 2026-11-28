@@ -2,7 +2,7 @@
 
 เว็บวิเคราะห์ยอดขายและลูกค้าจากชุดข้อมูล Online Retail II ปี 2009–2011 พิมพ์คำถามภาษาไทยหรืออังกฤษ แล้วดูตาราง คำสั่ง SQL และหลักฐานที่ใช้คำนวณได้ในหน้าเดียว
 
-[คู่มือเปิดเว็บ](docs/WEB_APP.md) · [สไลด์นำเสนอ](presentation/customer-intelligence-talk.pptx) · [ผลประเมิน](reports/BENCHMARK_FOLLOWUP.md) · [คู่มืออ่านโค้ด](docs/CODE_HANDOFF.md)
+[คู่มือเปิดเว็บ](docs/WEB_APP.md) · [สไลด์นำเสนอ PDF](presentation/customer-intelligence-presentation.pdf) · [ผลประเมิน](reports/BENCHMARK_FOLLOWUP.md) · [คู่มืออ่านโค้ด](docs/CODE_HANDOFF.md)
 
 ## ใช้ทำอะไรได้บ้าง
 
